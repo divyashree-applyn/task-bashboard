@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tasks</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="top">
+      <div>
+        <p class="eyebrow">Workspace</p>
+        <h1>Tasks</h1>
+        <p class="lede">Keep track of what the team is working on this week.</p>
+      </div>
+      <div id="health" class="health">Checking API…</div>
+    </header>
+
+    <section class="stats" id="stats"></section>
+
+    <section class="panel">
+      <h2>Add a task</h2>
+      <form id="task-form">
+        <label>
+          Title
+          <input name="title" required maxlength="200" placeholder="What needs doing?" />
+        </label>
+        <label>
+          Owner
+          <input name="owner" maxlength="80" value="You" />
+        </label>
+        <button type="submit">Add task</button>
+      </form>
+      <p id="form-error" class="error" hidden></p>
+    </section>
+
+    <section class="panel">
+      <h2>Tasks</h2>
+      <div id="tasks" class="tasks"></div>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
